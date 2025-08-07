@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>XPLAY.TN</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #000;
+      color: #fff;
+    }
+    header {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      color: gold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #222;
+      padding: 10px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: gold;
+      color: black;
+    }
+    section {
+      padding: 20px;
+      text-align: center;
+    }
+    .service {
+      background: #1a1a1a;
+      margin: 10px auto;
+      padding: 15px;
+      max-width: 400px;
+      border: 1px solid gold;
+      border-radius: 10px;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 15px;
+      color: #aaa;
+      margin-top: 30px;
+    }
+    .lang-switch {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 14px;
+    }
+    .lang-switch a {
+      margin: 0 5px;
+      color: white;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="lang-switch">
+    <a href="#" onclick="setLang('ar')">🇹🇳 عربي</a> | <a href="#" onclick="setLang('fr')">🇫🇷 Français</a>
+  </div>
+  <header>
+    <h1>XPLAY.TN</h1>
+    <p id="welcome-text">شحن الألعاب والمراهنات بسرعة وأمان</p>
+  </header>
+
+  <nav>
+    <a href="#games" id="nav-games">🎮 الألعاب</a>
+    <a href="#bets" id="nav-bets">🎰 مراهنات</a>
+    <a href="#payment" id="nav-payment">💳 الدفع</a>
+    <a href="#contact" id="nav-contact">📞 تواصل معنا</a>
+  </nav>
+
+  <section id="games">
+    <h2 id="games-title">🎮 الألعاب</h2>
+    <div class="service" id="game1">Free Fire - اطلب الشحن عبر واتساب</div>
+    <div class="service" id="game2">PUBG - اطلب الشحن عبر واتساب</div>
+    <div class="service" id="game3">Call of Duty - اطلب الشحن عبر واتساب</div>
+    <div class="service" id="game4">FIFA / eFootball - اطلب الشحن عبر واتساب</div>
+    <div class="service" id="game5">Delta Forces - اطلب الشحن عبر واتساب</div>
+  </section>
+
+  <section id="bets">
+    <h2 id="bets-title">🎰 شحن مواقع المراهنات</h2>
+    <div class="service" id="bet1">
+      شحن حساب x10Bet بالدينار أو USDT<br />
+      🔗 <a href="https://wa.me/21696332592" style="color: gold;">راسلنا على واتساب الآن</a>
+    </div>
+  </section>
+
+  <section id="payment">
+    <h2 id="payment-title">💳 طرق الدفع</h2>
+    <p>D17 - Flouci - Virement bancaire - USDT</p>
+  </section>
+
+  <section id="contact">
+    <h2 id="contact-title">📞 تواصل معنا</h2>
+    <p>رقم واتساب: <a href="https://wa.me/21696332592" style="color: gold;">96332592</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 XPLAY.TN - جميع الحقوق محفوظة
+  </footer>
+
+  <script>
+    const translations = {
+      ar: {
+        welcome: "شحن الألعاب والمراهنات بسرعة وأمان",
+        navGames: "🎮 الألعاب",
+        navBets: "🎰 مراهنات",
+        navPayment: "💳 الدفع",
+        navContact: "📞 تواصل معنا",
+        gamesTitle: "🎮 الألعاب",
+        betsTitle: "🎰 شحن مواقع المراهنات",
+        paymentTitle: "💳 طرق الدفع",
+        contactTitle: "📞 تواصل معنا",
+        game1: "Free Fire - اطلب الشحن عبر واتساب",
+        game2: "PUBG - اطلب الشحن عبر واتساب",
+        game3: "Call of Duty - اطلب الشحن عبر واتساب",
+        game4: "FIFA / eFootball - اطلب الشحن عبر واتساب",
+        game5: "Delta Forces - اطلب الشحن عبر واتساب",
+        bet1: "شحن حساب x10Bet بالدينار أو USDT<br />🔗 <a href='https://wa.me/21696332592' style='color: gold;'>راسلنا على واتساب الآن</a>",
+        paymentText: "D17 - Flouci - Virement bancaire - USDT",
+        contactText: "رقم واتساب: <a href='https://wa.me/21696332592' style='color: gold;'>96332592</a>"
+      },
+      fr: {
+        welcome: "Recharge rapide et sécurisée de vos jeux et comptes de paris",
+        navGames: "🎮 Jeux",
+        navBets: "🎰 Paris",
+        navPayment: "💳 Paiement",
+        navContact: "📞 Contactez-nous",
+        gamesTitle: "🎮 Jeux",
+        betsTitle: "🎰 Recharge de comptes de paris",
+        paymentTitle: "💳 Moyens de paiement",
+        contactTitle: "📞 Contactez-nous",
+        game1: "Free Fire - Commandez la recharge via WhatsApp",
+        game2: "PUBG - Commandez la recharge via WhatsApp",
+        game3: "Call of Duty - Commandez la recharge via WhatsApp",
+        game4: "FIFA / eFootball - Commandez la recharge via WhatsApp",
+        game5: "Delta Forces - Commandez la recharge via WhatsApp",
+        bet1: "Recharge de compte x10Bet en Dinars ou USDT<br />🔗 <a href='https://wa.me/21696332592' style='color: gold;'>Contactez-nous sur WhatsApp</a>",
+        paymentText: "D17 - Flouci - Virement bancaire - USDT",
+        contactText: "WhatsApp: <a href='https://wa.me/21696332592' style='color: gold;'>96332592</a>"
+      }
+    };
+
+    function setLang(lang) {
+      const t = translations[lang];
+      document.getElementById("welcome-text").innerHTML = t.welcome;
+      document.getElementById("nav-games").textContent = t.navGames;
+      document.getElementById("nav-bets").textContent = t.navBets;
+      document.getElementById("nav-payment").textContent = t.navPayment;
+      document.getElementById("nav-contact").textContent = t.navContact;
+      document.getElementById("games-title").textContent = t.gamesTitle;
+      document.getElementById("bets-title").textContent = t.betsTitle;
+      document.getElementById("payment-title").textContent = t.paymentTitle;
+      document.getElementById("contact-title").textContent = t.contactTitle;
+      document.getElementById("game1").textContent = t.game1;
+      document.getElementById("game2").textContent = t.game2;
+      document.getElementById("game3").textContent = t.game3;
+      document.getElementById("game4").textContent = t.game4;
+      document.getElementById("game5").textContent = t.game5;
+      document.getElementById("bet1").innerHTML = t.bet1;
+      document.getElementById("payment").querySelector("p").textContent = t.paymentText;
+      document.getElementById("contact").querySelector("p").innerHTML = t.contactText;
+    }
+    // الافتراضي اللغة العربية
+    setLang("ar");
+  </script>
+</body>
+</html>
